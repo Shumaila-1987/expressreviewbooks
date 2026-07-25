@@ -1,0 +1,2 @@
+$ curl -s -X POST "http://localhost:5000/customer/login" -H "Content-Type: application/json" -d "{\"username\":\"fahad123\", \"password\":\"mypassword\"}"
+{"message":"User successfully logged in"}

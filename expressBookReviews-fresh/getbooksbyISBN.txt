@@ -1,0 +1,21 @@
+PS G:\expressBookReview\expressBookReview> curl http://127.0.0.1:5000/isbn/5
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"author":"Unknown","title":"The Book Of Job","reviews":{}}
+RawContent        : HTTP/1.1 200 OK
+                    Connection: keep-alive
+                    Keep-Alive: timeout=5
+                    Content-Length: 59
+                    Content-Type: application/json; charset=utf-8
+                    Date: Sat, 11 Jul 2026 04:04:47 GMT
+                    ETag: W/"3b-IQyITFDaQMbAB3azimWk...
+Forms             : {}
+Headers           : {[Connection, keep-alive], [Keep-Alive, timeout=5],
+                    [Content-Length, 59], [Content-Type, application/json;
+                    charset=utf-8]...}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : mshtml.HTMLDocumentClass
+RawContentLength  : 59

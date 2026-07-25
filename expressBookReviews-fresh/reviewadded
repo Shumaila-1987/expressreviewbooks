@@ -1,0 +1,2 @@
+$ curl -s -b cookies.txt -X PUT "http://localhost:5000/customer/auth/review/5?review=Amazing%20book,%20highly%20recommended!"
+{"message":"Review successfully added/updated","reviews":{"fahad123":"Amazing book, highly recommended!"}}
